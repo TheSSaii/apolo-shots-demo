@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { business } from '../data/business'
+import { assetUrl } from '../utils/asset'
 
 type AgeGateProps = { onAccept: () => void }
 
@@ -34,7 +35,7 @@ export function AgeGate({ onAccept }: AgeGateProps) {
 
       <div className="relative w-full max-w-md text-center">
         <img
-          src="/images/logo.jpg"
+          src={assetUrl('images/logo.jpg')}
           alt="Logo de Apolo Shots"
           width={128}
           height={128}

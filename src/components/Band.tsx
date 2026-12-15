@@ -1,8 +1,9 @@
+import { assetUrl } from '../utils/asset'
 export function Band() {
   return (
     <section id="tamanos" className="relative isolate overflow-hidden border-y border-line">
       <div className="duotone duotone-soft absolute inset-0 -z-10" aria-hidden="true">
-        <img src="/images/place-1.jpg" alt="" loading="lazy" />
+        <img src={assetUrl('images/place-1.jpg')} alt="" loading="lazy" />
       </div>
       <div aria-hidden="true" className="absolute inset-0 bg-ink/65 md:bg-ink/60" />
 

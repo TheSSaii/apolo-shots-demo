@@ -2,6 +2,10 @@
 
 Sitio de una página para **Apolo Shots**, coctelería de granizados, micheladas y shots con dos sedes en el área metropolitana de Medellín (Bello y Popular).
 
+- **Demo publicada (GitHub Pages):** <https://thessaii.github.io/apolo-shots-demo/>
+- **Repositorio:** <https://github.com/TheSSaii/apolo-shots-demo>
+- **Stack:** React 19 + TypeScript + Vite + Tailwind CSS v4.
+
 ## Cómo correrlo
 
 ```bash

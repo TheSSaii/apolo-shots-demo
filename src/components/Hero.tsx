@@ -2,6 +2,7 @@ import { business, whatsappMessages } from '../data/business'
 import { buildWhatsAppUrl } from '../utils/whatsapp'
 import { BrandMark } from './BrandMark'
 import { StarIcon, WhatsAppIcon } from './Icons'
+import { assetUrl } from '../utils/asset'
 
 export function Hero() {
   return (
@@ -80,7 +81,7 @@ export function Hero() {
 
             <div className="absolute inset-[15%] overflow-hidden rounded-full ring-1 ring-white/10">
               <img
-                src="/images/place-3.jpg"
+                src={assetUrl('images/place-3.jpg')}
                 alt="Dos micheladas servidas con escarchado azul y cerezas"
                 className="size-full object-cover"
                 fetchPriority="high"
